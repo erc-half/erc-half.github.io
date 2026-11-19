@@ -45,7 +45,7 @@ Our formalization will use [Lean](https://lean-lang.org/) and [Mathlib](https://
 
 ### PhD Students
 
-* [Koen Bresters](https://www.mi.fu-berlin.de/math/groups/top/members/Master/Bresters.html) (starting Fall 2026)
+* [Koen Bresters](https://www.mi.fu-berlin.de/math/groups/top/members/Master/Bresters.html)
 * [Pauwel Van Den Eeckhaut](https://be.linkedin.com/in/pauwel-van-den-eeckhaut-78746b1b2)
 * [Lua Viana Reis](https://github.com/lua-vr)
 
@@ -64,7 +64,7 @@ Our formalization will use [Lean](https://lean-lang.org/) and [Mathlib](https://
 * Evgenia Karunus
 * Pan Lin
 * Felix Pernegger
-* Mara Silge (starting Fall 2026)
+* Mara Silge
 
 ## Papers and Preprints
 <!-- reverse chronological -->
