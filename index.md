@@ -54,6 +54,7 @@ Our formalization will use [Lean](https://lean-lang.org/) and [Mathlib](https://
 * [Polona Durcik](https://www.chapman.edu/our-faculty/polona-durcik.aspx) (Summer 2026)
 * [Lasha Ephremidze](https://tcms.org.ge/ephremidze-lasha/) (Summer 2026)
 * [Lars Niedorf](https://www.math.wisc.edu/staff/niedorf-lars/) (Summer 2026)
+* [Roman Romanov](https://math-cs.spbu.ru/en/people/romanov-r-v/) (Fall 2026)
 * [Joris Roos](https://www.uml.edu/profile/joris_roos) (Spring/Summer 2026)
 * [Lenka Slavı́ková](https://www.karlin.mff.cuni.cz/~slavikova) (Summer 2026)
 
