@@ -38,7 +38,7 @@ Our formalization will use [Lean](https://lean-lang.org/) and [Mathlib](https://
 ### Postdocs
 
 * [Tainara Gobetti Borges](https://sites.google.com/brown.edu/tainaraborgeswebpage/home)
-* [Pavel Gubkin](https://chebyshev.spbu.ru/en/people/pavel-v-gubkin/)
+* [Pavel Gubkin](https://www.math.uni-bonn.de/people/gubkin/)
 * [Stefanos Lappas](https://sites.google.com/view/stefanos-lappas/)
 * [Leopold Mayer](https://github.com/leomayer1)
 * [Michael Rothgang](https://www.math.uni-bonn.de/people/rothgang/)
