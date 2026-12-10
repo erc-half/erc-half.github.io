@@ -40,12 +40,12 @@ Our formalization will use [Lean](https://lean-lang.org/) and [Mathlib](https://
 * [Tainara Gobetti Borges](https://sites.google.com/brown.edu/tainaraborgeswebpage/home)
 * [Pavel Gubkin](https://chebyshev.spbu.ru/en/people/pavel-v-gubkin/)
 * [Stefanos Lappas](https://sites.google.com/view/stefanos-lappas/)
-* [Leopold Mayer](https://math.washington.edu/people/leopold-mayer)
+* [Leopold Mayer](https://github.com/leomayer1)
 * [Michael Rothgang](https://www.math.uni-bonn.de/people/rothgang/)
 
 ### PhD Students
 
-* [Koen Bresters](https://www.mi.fu-berlin.de/math/groups/top/members/Master/Bresters.html)
+* [Koen Bresters](https://github.com/koenbres04)
 * [Pauwel Van Den Eeckhaut](https://be.linkedin.com/in/pauwel-van-den-eeckhaut-78746b1b2)
 * [Lua Viana Reis](https://github.com/lua-vr)
 
